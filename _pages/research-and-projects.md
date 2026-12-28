@@ -8,7 +8,7 @@ redirect_from:
   - /research-and-projects.md
 ---
 
-## Publications
+## Published Projects
 
 📄 **Sabiha Salma**, S M Hasan Mansur, Yule Zhang, and Kevin Moran, "GuiEvo: Automated Evolution of Mobile App UIs", in proceedings of the 21st International Conference on Mining Software Repositories (MSR 2024), Lisbon, Portugal, April 15th-16th, 2024.  
 [PDF](https://static1.squarespace.com/static/53065911e4b0cca0183fc14a/t/5ded6c7f9778c378d7cf4a1e/1575840895324/Preprint+Coming+Soon.pdf){: .btn}  [Code](){: .btn}  [Citation](){: .btn}
@@ -70,6 +70,7 @@ redirect_from:
 
 ---
 
+<!--
 ## Selected Projects
 
 **Mechanisms of Action Prediction \| November, 2020 \| Python**
@@ -82,3 +83,5 @@ redirect_from:
 * Demonstrated different learned concepts of prototype development, heuristic evolution, interaction design iteration, usability evolution and visual design iteration.
 * Done in collaboration as a course requirement of SWE 632 : User Interface Design & Development
 * [Demonstration](https://drive.google.com/file/d/1TPwI2AuoLMUcTB__NHrbYzCdhrHQjiiK/view?usp=sharing){: .btn}   [Code](https://github.com/hasanmansur/golpogujob){: .btn}
+
+-->
