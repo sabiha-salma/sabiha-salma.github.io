@@ -9,9 +9,19 @@ redirect_from:
   - /about.html
 ---
 
-Sabiha Salma is pursuing her MS in Software Engineering at [Computer Science Department](https://www.cs.gmu.edu){:target="_blank"} from [George Mason University (GMU)](https://www.gmu.edu){:target="_blank"}, Virginia. She graduated with her MS in CS from the same department in Fall 2024 and BS in CS from the Department of Computer Science & Engineering of [University of Dhaka (DU)](https://www.du.ac.bd/body/CSE){:target="_blank"}, Bangladesh in 2014. Sabiha's research interests include Human Computer Interaction, Software Engineering, ArtificiaI Intelligence for Software Engineering, ArtificiaI Intelligence for Education.
+### [View my Resume](https://sabiha-salma.github.io/resume/){:target="_blank"} | Open to Work Full-time | Permanent US Resident
 
-<!--Sabiha Salma is pursuing her PhD in Computer Science from George Mason University (GMU), Virginia. She graduated with her B.Sc. in CS from the Department of Computer Science & Engineering of University of Dhaka (DU), Bangladesh in 2014. Sabiha joined GMU in Fall 2018. Currently she is working in SAGE lab led by Dr. Kevin Moran, Assistant Professor at University of Central Florida (UCF). Sabiha’s research is focused on Automated UI Analysis, HCI Considerations for Developer Tools, and ArtificiaI Intelligence for Software Engineering.-->
+Sabiha Salma is a software engineering professional and researcher with dual Master's degrees in Software Engineering and Computer Science from [Computer Science Department](https://www.cs.gmu.edu){:target="_blank"} of [George Mason University (GMU)](https://www.gmu.edu){:target="_blank"}, Virginia. My interests lie at the intersection of Software Engineering, Human-Computer Interaction (HCI), UI/UX, and intelligent software automation.
+
+Her project experience spans computer vision, automated GUI analysis, mobile application development, deceptive design pattern identification, and software testing, with publications at top-tier software engineering conferences, including ICSE and MSR. She is particularly passionate about bridging the gap between technology and human needs by developing intelligent, intuitive, and user-centered software solutions.
+
+With a technical background in Python, Java, computer vision, and quantitative data analysis, Sabiha brings an analytical and research-driven approach to problem-solving. Her extensive teaching, mentoring, and team leadership experience has further strengthened her communication, collaboration, adaptability, and leadership skills.
+
+Sabiha is currently open to industry opportunities in Software Engineering, UI/UX Research, Human-Computer Interaction, Research and Development (R&D), and software automation, where I can translate my research expertise into meaningful, real-world solutions.
+
+Outside her professional pursuits, Sabiha enjoys traveling and photography and actively engage in humanitarian, interfaith, and community service initiatives.
+
+
 
 ### Contact Info:
 
