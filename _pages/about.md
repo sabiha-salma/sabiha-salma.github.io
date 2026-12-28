@@ -26,7 +26,7 @@ Email: sabiha [dot] salma [dot] 14 [at] gmail [dot] com
 
 ## News
 * [Dec.2026] Graduated with MS in Software Engineering! 👩‍🎓
-* [Aug.2026] Received the GREEN CARD!! 
+* [Aug.2026] Received the GREEN CARD! 🇺🇸
 * [Aug.2025] Started MS in Software Engineering! 
 * [Aug.2024] Graduated with MS in Computer Science! 👩‍🎓
 * [Jan.2024] Our paper entitled **GuiEvo: Automated Evolution of Mobile App UIs** <span style="color:forestgreen;"> got accepted</span> in 21st International Conference on Mining Software Repositories (MSR'24)!
