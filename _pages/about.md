@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-### [View my Resume](https://sabiha-salma.github.io/resume/){:target="_blank"} | Open to Work Full-time | Permanent US Resident
+## [View my Resume](https://sabiha-salma.github.io/files/resume.pdf){:target="_blank"} | Open to Work Full-time | Permanent US Resident
 
 Sabiha Salma is a software engineering professional and researcher with dual Master's degrees in Software Engineering and Computer Science from [Computer Science Department](https://www.cs.gmu.edu){:target="_blank"} of [George Mason University (GMU)](https://www.gmu.edu){:target="_blank"}, Virginia. My interests lie at the intersection of Software Engineering, Human-Computer Interaction (HCI), UI/UX, and intelligent software automation.
 
