@@ -20,7 +20,7 @@ redirect_from:
 ### Contact Info:
 
 <!--Office: Nguyen Engineering Building 4403, Fairfax, VA, 22030-->  
-Email: ssalma [at] gmu [dot] edu  
+Email: sabiha [dot] salma [dot] 14 [at] gmail [dot] com  
 
 ---  
 
