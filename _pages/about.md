@@ -10,7 +10,6 @@ redirect_from:
 ---
 
 ## View my [resumé](https://sabiha-salma.github.io/files/resume.pdf){:target="_blank"} | Open to work full-time | Permanent US resident
-
 * Earned dual Master's degrees in Software Engineering and Computer Science from [George Mason University (GMU)](https://www.gmu.edu){:target="_blank"}, Virginia. 
 * Interested to work at the intersection of Software Engineering, Human-Computer Interaction (HCI), UI/UX, and intelligent software automation.
 * 3+ years of experience in software engineering research projects spanning over computer vision, automated GUI analysis, mobile application development with publications at top-tier software engineering conferences

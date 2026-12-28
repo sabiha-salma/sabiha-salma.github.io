@@ -11,10 +11,10 @@ redirect_from:
 ## Education
 
 🎓 MS in Software Engineering
-:   George Mason University \| Fall 2025 - Present
+:   George Mason University \| Fall 2026
 
 🎓 MS in Computer Science
-:   George Mason University \| Fall 2024 \| Advisor: [Dr. Kevin Moran](https://www.kpmoran.com){:target="_blank"}
+:   George Mason University \| Fall 2024
 
 🧑‍🎓 BS in Computer Science
 :   University of Dhaka \| Spring 2014
@@ -25,8 +25,8 @@ redirect_from:
 
 * Software Engineering
 * Human Computer Interaction
-* Artificial Intelligence
-* Computer Vision
+* UI/UX
+* Python Programming
 * Teaching
 
 ---  
