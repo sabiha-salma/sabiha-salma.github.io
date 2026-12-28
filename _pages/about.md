@@ -9,17 +9,12 @@ redirect_from:
   - /about.html
 ---
 
-## [View my Resume](https://sabiha-salma.github.io/files/resume.pdf){:target="_blank"} | Open to Work Full-time | Permanent US Resident
+## View my [resumé](https://sabiha-salma.github.io/files/resume.pdf){:target="_blank"} | Open to work full-time | Permanent US resident
 
-Sabiha Salma is a software engineering professional and researcher with dual Master's degrees in Software Engineering and Computer Science from [Computer Science Department](https://www.cs.gmu.edu){:target="_blank"} of [George Mason University (GMU)](https://www.gmu.edu){:target="_blank"}, Virginia. My interests lie at the intersection of Software Engineering, Human-Computer Interaction (HCI), UI/UX, and intelligent software automation.
-
-Her project experience spans computer vision, automated GUI analysis, mobile application development, deceptive design pattern identification, and software testing, with publications at top-tier software engineering conferences, including ICSE and MSR. She is particularly passionate about bridging the gap between technology and human needs by developing intelligent, intuitive, and user-centered software solutions.
-
-With a technical background in Python, Java, computer vision, and quantitative data analysis, Sabiha brings an analytical and research-driven approach to problem-solving. Her extensive teaching, mentoring, and team leadership experience has further strengthened her communication, collaboration, adaptability, and leadership skills.
-
-Sabiha is currently open to industry opportunities in Software Engineering, UI/UX Research, Human-Computer Interaction, Research and Development (R&D), and software automation, where I can translate my research expertise into meaningful, real-world solutions.
-
-Outside her professional pursuits, Sabiha enjoys traveling and photography and actively engage in humanitarian, interfaith, and community service initiatives.
+* Earned dual Master's degrees in Software Engineering and Computer Science from [George Mason University (GMU)](https://www.gmu.edu){:target="_blank"}, Virginia. 
+* Interested to work at the intersection of Software Engineering, Human-Computer Interaction (HCI), UI/UX, and intelligent software automation.
+* 3+ years of experience in software engineering research projects spanning over computer vision, automated GUI analysis, mobile application development with publications at top-tier software engineering conferences
+* Actively engaged in humanitarian, interfaith, and community service initiatives.
 
 
 
